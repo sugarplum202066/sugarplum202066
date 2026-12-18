@@ -22,8 +22,8 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); text-wrap: balance; }
 figure a { display: block; }
 .wrap { width: min(1392px, calc(100% - clamp(38px, 9.3vw, 160px))); margin-inline: auto; }
-.skip { position: fixed; transform: translateY(-120%); left: 14px; top: 4px; padding: 7px 16px; z-index: 5; color: white; background: var(--ink); }
-.skip:focus { transform: none; }
+.skip { position: fixed; left: 14px; top: 4px; padding: 7px 16px; z-index: 5; color: white; background: var(--ink); }
+.skip:not(:focus) { clip-path: inset(50%); pointer-events: none; }
 .masthead { display: flex; align-items: center; gap: clamp(28px, 4.4vw, 85px); min-height: 82px; border-bottom: 1px solid var(--ink); }
 .brand { display: flex; align-items: center; gap: 17px; white-space: nowrap; }
 .brand span { font: 700 38px/.95 Georgia, serif; letter-spacing: -.09em; }
